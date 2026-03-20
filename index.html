@@ -504,6 +504,70 @@
       color: var(--color-text-secondary);
     }
 
+    /* Testimonials Section */
+    .testimonials {
+      padding: 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .testimonial-card {
+      background: #fff;
+      border: 1px solid var(--color-border);
+      border-radius: 16px;
+      padding: 24px;
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .testimonial-card:hover {
+      border-color: var(--color-text-tertiary);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .testimonial-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: contain;
+      background: var(--color-border-light);
+      padding: 4px;
+      flex-shrink: 0;
+    }
+
+    .testimonial-author {
+      font-weight: 500;
+      font-size: 15px;
+      color: var(--color-text-primary);
+    }
+
+    .testimonial-role {
+      font-size: 13px;
+      color: var(--color-text-secondary);
+    }
+
+    .testimonial-content {
+      font-size: 15px;
+      color: var(--color-text-secondary);
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+
     /* CTA Section */
     .cta {
       padding: 120px 24px;
@@ -638,6 +702,10 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
       .footer-top {
         grid-template-columns: 1fr 1fr;
         gap: 40px;
@@ -664,6 +732,11 @@
       .stats-inner {
         grid-template-columns: 1fr;
         gap: 24px;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
       }
 
       .footer-top {
@@ -812,6 +885,119 @@
     </div>
   </section>
 
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h2 class="section-title">Loved by our users</h2>
+    <p class="section-subtitle">
+      See how businesses are saving time and scaling their operations with Phyrinx AI.
+    </p>
+
+    <div class="testimonials-grid">
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="Zinger Rentals" class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">Zinger Rentals</div>
+            <div class="testimonial-role">Enterprise User</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"Phyrinx AI revolutionized our rental booking process. The voice agents handle
+          all our customer inquiries effortlessly!"</p>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="Kevin Morphad" class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">Kevin Morphad</div>
+            <div class="testimonial-role">Bot for $400 voice calling agents set up</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"Getting the bot for $400 voice calling agents set up was the best investment
+          ever. It's saving us countless hours every week!"</p>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="Sarah J." class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">Sarah J.</div>
+            <div class="testimonial-role">Free user of Automations</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"The free automation tools helped us streamline our daily workflow. Everything is
+          so much faster now."</p>
+      </div>
+
+      <!-- Testimonial 4 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="Mark T." class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">Mark T.</div>
+            <div class="testimonial-role">Free user of Automations</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"I can't believe how much we can do on the free tier! Task automation is smooth,
+          reliable, and powerful."</p>
+      </div>
+
+      <!-- Testimonial 5 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="Elena V." class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">Elena V.</div>
+            <div class="testimonial-role">Free user of Automations</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"Automating our repetitive tasks gave me my weekends back. Highly recommend their
+          automation platform."</p>
+      </div>
+
+      <!-- Testimonial 6 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="David R." class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">David R.</div>
+            <div class="testimonial-role">Free user of Automations</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"Setting up custom automations was a breeze. We connected all our apps without
+          writing any code at all."</p>
+      </div>
+
+      <!-- Testimonial 7 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="Anita M." class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">Anita M.</div>
+            <div class="testimonial-role">Free user of Automations</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"Our team productivity skyrocketed once we started using their free automation
+          features. Truly game-changing."</p>
+      </div>
+
+      <!-- Testimonial 8 -->
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img src="assets/img/OF1bik2zVZSkrbcYg0is1OC7OM.svg" alt="Chris L." class="testimonial-logo">
+          <div>
+            <div class="testimonial-author">Chris L.</div>
+            <div class="testimonial-role">Free user of Automations</div>
+          </div>
+        </div>
+        <p class="testimonial-content">"Incredible value! We automated lead tracking and follow-ups within minutes using
+          their intuitive app interface."</p>
+      </div>
+    </div>
+  </section>
 
   <!-- CTA Section -->
   <section class="cta">
